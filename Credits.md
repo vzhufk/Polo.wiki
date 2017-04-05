@@ -1,2 +1,2 @@
-Created by Vadym Zhufyak
+Created by Vadym Zhufyak    
 Controled by Igor Skutar
